@@ -1,7 +1,7 @@
 import s from './App.module.css'
 import { api } from './constants/api'
 import { useState, useEffect } from 'react'
-import logo from '/logo.png'
+import logo from '/logo.svg'
 
 function App() {
   const [data, setData] = useState([])
@@ -18,7 +18,7 @@ function App() {
 
   return (
     <>
-      <img className={s.logo} src={logo} alt="Logo Rick and Morty" />
+      <img className={s.logo} src={logo} alt="Logo Dragon Ball" />
       <div>
         <label>Search name</label>
         <input type="text" placeholder='Type the name you want' value={name} onChange={(e) => setName(e.target.value)}/>
@@ -28,8 +28,8 @@ function App() {
           return(
             <div>
               <img src={item.image} alt="" />
-              <h2>{item.name}</h2>
-              <h3>{item.ki}</h3>
+              <p>{item.name}</p>
+              <p>{item.ki}</p>
             </div>
           )
         })}
